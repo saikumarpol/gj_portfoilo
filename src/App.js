@@ -1,12 +1,12 @@
-import React, { useState, useEffect } from "react";
-import Navbar from "./components/Navbar";
-import Home from "./components/Home";
-import Skills from "./components/Skills";
-import Projects from "./components/Projects";
-import Education from "./components/Education";
-import Achievements from "./components/Achievements";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import React from "react";
+import Navbar from "./components/Navbar.jsx";
+import Home from "./components/Home.jsx";
+import Skills from "./components/Skills.jsx";
+import Projects from "./components/Projects.jsx";
+import Education from "./components/Education.jsx";
+import Achievements from "./components/Achievements.jsx";
+import Contact from "./components/Contact.jsx";
+import Footer from "./components/Footer.jsx";
 
 export default function App() {
   return (
@@ -28,7 +28,7 @@ export default function App() {
         }
       `}</style>
 
-  <Navbar />
+      <Navbar />
 
       <section id="home">
         <Home />
@@ -48,6 +48,7 @@ export default function App() {
       <section id="contact">
         <Contact />
       </section>
+
       <Footer />
     </div>
   );
